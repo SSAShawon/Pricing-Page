@@ -1,0 +1,23 @@
+nav{
+    display: flex ;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    
+}
+.right{
+    font-size: 2rem;
+    display: flex;
+    gap: 15px;
+}
+a{
+        text-decoration: none;
+        padding: 10px;
+        color: black;
+        background-color: rgb(255, 255, 255);
+}
+a:hover{
+    color: rgb(255, 255, 255);
+    background-color: rgb(91, 91, 207);
+    border-radius: 10px;
+}
